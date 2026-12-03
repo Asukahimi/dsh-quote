@@ -16,7 +16,7 @@
 通过 DSH 的 profile 插件机制安装：
 
 ```powershell
-dsh plugin --profile desktop add link:D:\path\to\dsh-quote
+dsh plugin --profile desktop add github:Asukahimi/dsh-quote
 ```
 
 安装后重启 DSH。`dsh plugin` 会把包写进 profile 的 `package.json`（dependencies + bundles），**不要手改** `package.json` 或往 `node_modules` 里手写目录——link 目标不存在时 DSH 会把 profile 配置重置成默认模板。
