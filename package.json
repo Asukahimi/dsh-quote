@@ -1,5 +1,5 @@
 {
-  "name": "dsh-quote",
+  "name": "dsh-reply-quote",
   "version": "0.1.0",
   "description": "Reply quoting: adds a 引用 button to each completed turn",
   "type": "module",
